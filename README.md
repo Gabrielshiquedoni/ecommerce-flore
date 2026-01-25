@@ -36,7 +36,7 @@ O sistema utiliza uma abordagem Full-Stack clássica:
 * 🔌 **Database Seeding:** O sistema preenche automaticamente o catálogo com produtos de teste ao iniciar.
 
 ## 🔧 Como executar o projeto
-1.  **Clone o repositório:** `git clone [URL-DO-SEU-REPO]`
+1.  **Clone o repositório:** `git clone https://github.com/Gabrielshiquedoni/ecommerce-flores.git`
 2.  **Execute o Back-end:** Rode a classe `JardimEncantadoApplication.java` na sua IDE.
 3.  **Acesse:** Abra `http://localhost:8080` no navegador.
 
