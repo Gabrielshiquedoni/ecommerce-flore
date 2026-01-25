@@ -9,7 +9,7 @@ Nada melhor do que ver o projeto funcionando. Aqui estão as telas principais:
 
 | **Página Inicial (Home)** | **Página de Produtos** |
 |:---:|:---:|
-| <img src="Prints/Home.jpeg" alt="Página Inicial" width="400"> | <img src="Prints/Pagprod.png" alt="Catálogo de Produtos" width="400"> |
+| <img src="Prints/Home.jpeg" alt="Página Inicial" width="400"> | <img src="Prints/pagprod.png" alt="Catálogo de Produtos" width="400"> |
 
 | **Detalhes do Produto** | **Carrinho de Compras** |
 |:---:|:---:|
